@@ -73,6 +73,7 @@ Companion editorial site: **[Priviy](https://www.priviy.com/)** — independent 
 - [OnionShare](https://onionshare.org/) — Tor-anonymous one-shot file sharing.
 - [Bitwarden Send](https://bitwarden.com/products/send/) — small files + secrets.
 - [Wormhole.app](https://wormhole.app/) — Magic Wormhole web port.
+- [ReMynd](https://remyndai.com) — Desktop app that gives your computer local photographic memory for you and your AI agents. Stored on your computer by default, with local transcription and zero-retention cloud AI endpoints.
 
 ## Password & secrets in the cloud
 
